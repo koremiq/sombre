@@ -13,7 +13,8 @@ add_executable (sombre
     "src/graphics/shader.c"     "src/graphics/shader.h"
     "src/graphics/texture.c"    "src/graphics/texture.h"
     "src/graphics/material.c"   "src/graphics/material.h"
- "src/scene/light.h" )
+    "src/scene/light.h"
+)
 
 target_link_libraries(sombre 
     PRIVATE
